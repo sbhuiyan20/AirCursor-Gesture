@@ -155,6 +155,5 @@ This project is licensed under the [AGPL v3](https://www.gnu.org/licenses/agpl-3
 
 ### Contact
 
-For questions or feedback, feel free to reach out to me at [vanillayhd@outlook.com](mailto:vanillayhd@outlook.com).
-
+For questions or feedback, feel free to reach out to me at sbhuiyan20@gmail.com or Shaminuzzaman Bhuiyan’s facevlbook
 Join us in redefining the future of human-computer interaction!
